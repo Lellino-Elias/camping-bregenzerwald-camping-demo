@@ -38,7 +38,7 @@ const campingBregenzerwald: CampsiteConfig = {
     heading: "Ein junger Platz mit Geschichte",
     headingEmphasis: "Geschichte",
     intro:
-      "Erst frisch eröffnet und doch tief verwurzelt: An einem historisch bedeutenden Umschlagplatz gelegen, verbindet der Campingpark moderne Architektur mit der Ruhe und Erholung, die dir die Natur hier schenkt.",
+      "An einem historisch bedeutenden Ort in der Bozenau gelegen, greift die Architektur den Charme des einstigen Bahnhofs und wichtigen Umschlagplatzes auf — und schafft so eine harmonische Verbindung mit der Natur des Bregenzerwaldes.",
   },
 
   awards: [],
@@ -93,8 +93,8 @@ const campingBregenzerwald: CampsiteConfig = {
 
   kontakt: {
     coords: { lat: 47.481306, lng: 9.846068 },
-    tel: "+43 5572 201264",
-    telHref: "tel:+435572201264",
+    tel: "+43 551694199",
+    telHref: "tel:+43551694199",
     mail: "info@camping-bregenzerwald.at",
     adresse: "Bozenau 135 · 6933 Doren · Vorarlberg",
     // coords: bewusst weggelassen — die Quelle nennt keine; Geocoding läuft separat.
